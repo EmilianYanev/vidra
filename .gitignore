@@ -1,0 +1,8 @@
+.env
+venv/
+.venv/
+__pycache__/
+.DS_Store
+vidra-pipe-risk/
+node_modules/
+llm_context.txt

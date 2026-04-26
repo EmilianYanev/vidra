@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+supabase
+pydantic
+geopandas
+shapely
+python-dotenv
+requests
+xgboost
+pandas
+scikit-learn
